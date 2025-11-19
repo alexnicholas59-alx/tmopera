@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F4F4">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TM OPERA O FRIED CHICKEN"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#8E44AD"
+            android:padding="10dp"
+            android:fontFamily="monospace"
+            android:gravity="center"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Paket Menu"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etNama"
+            android:fontFamily="monospace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan nama paket"
+            android:background="#FFFFFF"
+            android:padding="10dp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Harga Satuan"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etHarga"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan harga"
+            android:inputType="number"
+            android:background="#FFFFFF"
+            android:fontFamily="monospace"
+            android:padding="10dp"/>
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="Jumlah Pesan"
+            android:fontFamily="monospace"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etJumlah"
+            android:fontFamily="monospace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan jumlah"
+            android:inputType="number"
+            android:background="#FFFFFF"
+            android:padding="10dp"/>
+
+
+        <Button
+            android:id="@+id/btnProses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PROSES"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:textColor="#FFFFFF"
+            android:fontFamily="monospace"
+            android:layout_marginTop="20dp"
+            android:background="#E67E22"/>
+
+
+        <TextView
+            android:id="@+id/tvHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:fontFamily="monospace"
+            android:layout_marginTop="20dp" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Uang Pembayaran"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:layout_marginTop="10dp"/>
+
+        <EditText
+            android:id="@+id/etBayar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Masukkan uang pembayaran"
+            android:inputType="number"
+            android:fontFamily="monospace"
+            android:background="#FFFFFF"
+            android:padding="10dp"/>
+
+
+        <Button
+            android:id="@+id/btnBayar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BAYAR"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:background="#8E44AD"
+            android:fontFamily="monospace"
+            android:layout_marginTop="20dp"/>
+
+
+        <TextView
+            android:id="@+id/tvKembali"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"/>
+
+
+        <ImageView
+            android:id="@+id/imgSukses"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:visibility="gone"
+            android:src="@drawable/dull" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:background="#BDBDBD"
+            android:textColor="#000000"
+            android:padding="10dp"
+            android:layout_marginTop="15dp"
+            android:fontFamily="monospace"/>
+    </LinearLayout>
+
+</ScrollView>

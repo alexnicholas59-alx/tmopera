@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#F4F4F4">
+
+    <TextView
+        android:id="@+id/titleKasir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aplikasi Kasir Android"
+        android:textSize="28sp"
+        android:fontFamily="monospace"
+        android:textStyle="bold"
+        android:textColor="#E67E22"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"/>
+
+    <ImageButton
+        android:id="@+id/btnMulai"
+        android:layout_width="250dp"
+        android:layout_height="350dp"
+        android:layout_centerInParent="true"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:elevation="5dp"
+        android:src="@drawable/soto"
+        android:scaleType="centerCrop"
+        android:contentDescription="Mulai Transaksi"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <TextView
+        android:id="@+id/tapLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Klik gambar untuk mulai transaksi"
+        android:textSize="16sp"
+        android:fontFamily="monospace"
+        android:textColor="#E67E22"
+        android:layout_below="@id/btnMulai"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+
+    <!-- TOMBOL EXIT -->
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:text="Exit"
+        android:textSize="18sp"
+        android:backgroundTint="#D9534F"
+        android:textColor="#FFFFFF"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"/>
+
+</RelativeLayout>
